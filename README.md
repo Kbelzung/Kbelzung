@@ -1,6 +1,7 @@
 # Kevin Belzung
 
 **Senior C# / .NET Software Engineer — Backend, APIs & Enterprise Integrations**
+
 Basel Area, Switzerland · [LinkedIn](https://www.linkedin.com/in/kevinbelzung)
 
 ---
